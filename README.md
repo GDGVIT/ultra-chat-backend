@@ -1,3 +1,7 @@
+
+
+
+
 <p align="center">
 <a href="https://dscvit.com">
 	<img width="400" src="https://user-images.githubusercontent.com/56252312/159312411-58410727-3933-4224-b43e-4e9b627838a3.png#gh-light-mode-only" alt="GDSC VIT"/>
@@ -61,8 +65,13 @@ go mod download
 
 ```bash
 # Set environment variables
+# Note: If running in an AWS environment (like EC2, ECS), AWS credentials
+# may be picked up automatically from the instance role.
 export PORT=5001
-export MONGODB_URI=your_mongodb_uri
+export DYNAMODB_TABLE_NAME=your_dynamodb_table_name
+export AWS_REGION=your_aws_region
+export AWS_ACCESS_KEY_ID=your_aws_access_key
+export AWS_SECRET_ACCESS_KEY=your_aws_secret_key
 export CLIENT_ID=your_discord_client_id
 export CLIENT_SECRET=your_discord_client_secret
 export REDIRECT_URI=your_redirect_uri
@@ -110,10 +119,10 @@ Key Endpoints:
 			<img src = "https://avatars.githubusercontent.com/u/79050483?v=4" width="150" height="150">
 		</p>
 			<p align="center">
-				<a href = "https://github.com/Noel-alex“>
+				<a href = "https://github.com/Noel-alex">
 					<img src = "http://www.iconninja.com/files/241/825/211/round-collaboration-social-github-code-circle-network-icon.svg" width="36" height = "36" alt="GitHub"/>
 				</a>
-				<a href = "https://www.linkedin.com/in/noel-alex-b1731128b/”>
+				<a href = "https://www.linkedin.com/in/noel-alex-b1731128b/">
 					<img src = "http://www.iconninja.com/files/863/607/751/network-linkedin-social-connection-circular-circle-media-icon.svg" width="36" height="36" alt="LinkedIn"/>
 				</a>
 			</p>

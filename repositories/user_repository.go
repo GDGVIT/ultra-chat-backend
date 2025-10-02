@@ -104,7 +104,7 @@ func (r *userRepository) CreateUser(user *models.User) error {
 func (r *userRepository) UpdateUser(id string, updateData map[string]interface{}) error {
 	// <<< --- ADD THIS CHECK --- >>>
 	// If the map of data to update is empty, there's nothing to do.
-	// This prevents the expression builder from failing.
+	// This prevents the expression builder from failing with an empty builder.
 	if len(updateData) == 0 {
 		log.Printf("UpdateUser called for user %s with no data to update. Skipping.", id)
 		return nil // Return success, as no work was needed.
